@@ -13,6 +13,7 @@ private final Bilregister bilregister;
             switch (IO.readln()) {
                 case "1" -> läggTillBil();
                 case "2" -> visaBilar();
+                case "3" -> IO.print(bilregister.sök_reg_nr(IO.readln("Registreringsnummer: ").trim()));
                 case "0" -> fortsätt = false;
                 default -> IO.println("Ogiltigt val.");
             }
